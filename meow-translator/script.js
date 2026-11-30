@@ -71,39 +71,59 @@ function randomChoice(arr) {
     return arr[Math.floor(Math.random() * arr.length)];
 }
 
-function generateMeow(wordCount) {
+function generateMeow(wordCount, dialect) {
+
+    const words = dialects[dialect];
     let result = [];
 
     for (let i = 0; i < wordCount; i++) {
-        result.push(randomChoice(meowWords));
+        result.push(
+            words[Math.floor(Math.random() * words.length)]
+        );
     }
 
     return result.join(" ");
 }
 
 document
-    .getElementById("translateBtn")
-    .addEventListener("click", () => {
+.getElementById("translateBtn")
+.addEventListener("click", () => {
 
-        const input = document
-            .getElementById("input")
-            .value
-            .trim();
+    const input = document
+        .getElementById("input")
+        .value
+        .trim();
 
-        if (!input) {
-            document.getElementById("output").textContent =
-                "angry meow";
-            return;
-        }
+    const dialect =
+        document.getElementById("dialect").value;
 
-        const wordCount = input.split(/\s+/).length;
-
+    if (!input) {
         document.getElementById("output").textContent =
-            generateMeow(wordCount);
+            "The cat refuses to translate.";
+        return;
+    }
 
-        document.getElementById("confidence").textContent =
-            (95 + Math.random() * 5).toFixed(2) + "%";
+    const wordCount =
+        input.split(/\s+/).length;
 
-        document.getElementById("mood").textContent =
-            randomChoice(catMoods);
-    });
+    document.getElementById("output").textContent =
+        generateMeow(wordCount, dialect);
+
+    document.getElementById("confidence").textContent =
+        (95 + Math.random() * 5).toFixed(2) + "%";
+
+    document.getElementById("mood").textContent =
+        randomChoice(catMoods);
+});
+
+const wordCount = input.split(/\s+/).length;
+
+  document.getElementById("output").textContent =
+    generateMeow(wordCount);
+
+  document.getElementById("confidence").textContent =
+    (95 + Math.random() * 5).toFixed(2) + "%";
+
+  document.getElementById("mood").textContent =
+    randomChoice(catMoods);
+});
