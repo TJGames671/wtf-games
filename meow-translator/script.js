@@ -1,15 +1,58 @@
-const meowWords = [
-    "meow",
-    "mrow",
-    "mrrp",
-    "nya",
-    "mrrrr",
-    "mew",
-    "prrr",
-    "mrrow",
-    "hiss",
-    "mraow"
-];
+const dialects = {
+    normal: [
+        "meow",
+        "mrrp",
+        "mraow",
+        "nya",
+        "prrr",
+        "mew"
+    ],
+
+    british: [
+        "meow, mate",
+        "quite meow",
+        "splendid mrrp",
+        "cheerio meow",
+        "good heavens",
+        "mrow indeed"
+    ],
+
+    medieval: [
+        "m'rrrp",
+        "thy meow",
+        "hark",
+        "forsooth",
+        "mraoweth",
+        "ye olde meow"
+    ],
+
+    quantum: [
+        "meow",
+        "not meow",
+        "both meow and not meow",
+        "schrödinger",
+        "uncertain mrrp",
+        "quantum nya"
+    ],
+
+    angry: [
+        "HISS",
+        "MEOW!",
+        "MRRRROW!",
+        "GRRR",
+        "ANGRY MEOW",
+        "hiss hiss"
+    ],
+
+    orange: [
+        "meow",
+        "food",
+        "lasagna",
+        "where braincell",
+        "chair",
+        "meow"
+    ]
+};
 
 const catMoods = [
     "Judgmental",
