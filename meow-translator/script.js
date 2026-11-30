@@ -115,15 +115,3 @@ document
     document.getElementById("mood").textContent =
         randomChoice(catMoods);
 });
-
-const wordCount = input.split(/\s+/).length;
-
-  document.getElementById("output").textContent =
-    generateMeow(wordCount);
-
-  document.getElementById("confidence").textContent =
-    (95 + Math.random() * 5).toFixed(2) + "%";
-
-  document.getElementById("mood").textContent =
-    randomChoice(catMoods);
-});
