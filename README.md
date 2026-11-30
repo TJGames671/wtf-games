@@ -1,6 +1,6 @@
 <div align="center">
 
-![WTF Games](icons/android-chrome-512x512.png)
+![WTF Games](icons/android-chrome-192x192.png)
 
 # wtf-games
 
