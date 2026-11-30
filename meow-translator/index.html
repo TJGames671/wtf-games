@@ -2,6 +2,7 @@
 <html>
   <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
@@ -11,6 +12,30 @@
     <script src="/meow-translator/script.js"></script>
   </head>
   <body>
-    
+    <div class="container">
+      <h1>🐱 Meow Translator™</h1>
+      <p class="subtitle">
+        Advanced Neural Feline Linguistics Engine v4.2
+      </p>
+
+      <textarea
+        id="input"
+        placeholder="Enter human text..."
+      ></textarea>
+
+      <button id="translateBtn">
+        Translate to Meow
+      </button>
+
+      <div class="result-box">
+        <h2>Translation</h2>
+        <p id="output">Awaiting human input...</p>
+
+        <div class="stats">
+          <p>Confidence: <span id="confidence">---</span></p>
+          <p>Cat Mood: <span id="mood">---</span></p>
+        </div>
+      </div>
+    </div>
   </body>
 </html>
