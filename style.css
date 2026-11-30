@@ -1,0 +1,121 @@
+/* Smooth scrolling for #about and #home links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Base page styling */
+body {
+    margin: 0;
+    padding-top: 80px; /* Prevents fixed banner from covering top content */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212; /* Dark arcade theme */
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* Fixed Top Banner */
+.top-banner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1f1f1f;
+    border-bottom: 2px solid #ff4757;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+/* Logos in the banner */
+.top-banner .logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #ff4757;
+    letter-spacing: 1px;
+}
+
+.top-banner .logo2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffa502;
+}
+
+/* Navigation Links */
+.top-banner nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+.top-banner nav a:hover {
+    color: #ff4757;
+}
+
+/* Main Headings & Paragraphs */
+h1, h2, p, a {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-top: 30px;
+    color: #ffa502;
+}
+
+p {
+    font-size: 1.1rem;
+    color: #cccccc;
+}
+
+/* Responsive Game Preview Image */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    border: 2px solid #333;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+    border-color: #ff4757;
+}
+
+/* Anchor Scroll Offset (keeps fixed banner from hiding section titles) */
+#about {
+    scroll-margin-top: 90px;
+    padding-top: 40px;
+    padding-bottom: 60px;
+    border-top: 1px solid #2f2f2f;
+    margin-top: 60px;
+}
+
+/* Mobile Screen Adjustments */
+@media (max-width: 600px) {
+    .top-banner {
+        flex-direction: column;
+        padding: 10px 15px;
+        gap: 8px;
+    }
+
+    body {
+        padding-top: 115px;
+    }
+
+    .top-banner nav a {
+        margin: 0 10px;
+        font-size: 0.9rem;
+    }
+}
